@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+artwork/
+*.png
+*.jpeg
+*.jpg
+*.webp
+*.zip
+*.tar*
+*.log
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
